@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <nav>
+    <div class="logo">Portfolio</div>
+
+    <button class="menu-toggle">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#badges">Badges</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+        <a href="#js-logic">MPs</a>
+        <button id="theme-toggle">
+            <i class="fas fa-sun"></i>
+        </button>
+    </div>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Hi! I'm <span>Hubert Kevin</span></h1>
+            <h3>Front End Developer</h3>
+            <p>Passionate about creating beautiful, functional, and user-friendly interfaces. I specialize in front-end development, using modern web technologies to build responsive and engaging websites. I enjoy turning design ideas into interactive user experiences through clean and efficient code.</p>
+            
+            <div class="hero-btns">
+                <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                <a href="#projects" class="btn btn-outline">View Projects</a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/SkyFlakessagithub" target="_blank" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/hkjwbantilan@mcm.edu.ph" target="_blank" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="mailto:hubertbantilan@gmail.com" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="img-container">
+                <img src="bgss.png" alt="Workspace">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+    <div class="container">
+        <h2>About Me</h2>
+        <p class="about-desc">
+            I’m an eager front-end developer passionate about building clean, responsive, and user-friendly websites. I enjoy learning new technologies and improving my skills to create responsive interfaces.
+
+        <div class="about-cards">
+            <div class="card">
+                <i class="fas fa-code card-icon"></i>
+                <h3>Clean Code</h3>
+                <p>Applying industry-standard best practices to build front-end projects that are easy to maintain and scale over time.</p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-palette card-icon"></i>
+                <h3>Modern Design</h3>
+                <p>Prioritizing user experience and responsive design principles to build high-quality web interfaces.</p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-brush card-icon"></i>
+                <h3>Layout Shift</h3>
+                <p>Fine-tuning every design to make sure the visual experience is as fast as it is beautiful.</p>
+            </div>
+        </div>
+    </div>
+    </section>
+
+    <section id="projects" class="projects">
+    <div class="container">
+        <h2>Featured Projects</h2>
+        <p class="section-subtitle">A selection of my recent work showcasing my skills and experience</p>
+
+        <div class="project-grid">
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="proj2.jpg" alt="E-Commerce Platform">
+                </div>
+                <div class="project-info">
+                    <h3>CAPS Laundrylink</h3>
+                    <p>A digitized system for a laundry business that manages customer records and service tracking.</p>
+                    <div class="tech-stack">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Js</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="Proj1.png" alt="Portfolio Design System">
+                </div>
+                <div class="project-info">
+                    <h3>GreenSense</h3>
+                    <p>GreenSense is a platform that helps farmers track sales and expenses to improve decisions and increase profitability.</p>
+                    <div class="tech-stack">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="proj33.png" alt="FitHub Fitness App">
+                </div>
+                <div class="project-info">
+                    <h3>FitHub Fitness App</h3>
+                    <p>FitHub is a fitness web app that helps people track and manage their workout lifestyle.</p>
+                    <div class="tech-stack">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
+    
+    <section class="machine-problems" id="js-logic">
+    <div class="container">
+        <h2>JavaScript Logic</h2>
+        <p class="section-subtitle">Interactive Solutions for Machine Problems</p>
+        
+        <div class="project-grid">
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-broom"></i></div>
+                <h3>MP1: Space Remover</h3>
+                <p>Removes every single space from your text.</p>
+                <input type="text" id="mp1-input" placeholder="Type something with spaces...">
+                <button onclick="removeSpaces()" class="btn-run">Remove Spaces</button>
+                <div class="result-box">Result: <span id="mp1-output">---</span></div>
+            </div>
+
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-search"></i></div>
+                <h3>MP2: Word Finder</h3>
+                <p>Check if a specific word exists in a sentence.</p>
+                <input type="text" id="sentence-input" placeholder="Enter a sentence...">
+                <input type="text" id="word-input" placeholder="Word to find...">
+                <button onclick="searchWord()" class="btn-run">Search</button>
+                <div class="result-box">Result: <span id="mp2-output">---</span></div>
+            </div>
+
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-exchange-alt"></i></div>
+                <h3>MP3: Word Replacer</h3>
+                <p>Replace a specific word in your sentence.</p>
+                <input type="text" id="mp3-sentence" placeholder="Main sentence...">
+                <input type="text" id="mp3-target" placeholder="Word to replace...">
+                <input type="text" id="mp3-new" placeholder="New word...">
+                <button onclick="replaceWord()" class="btn-run">Replace Word</button>
+                <div class="result-box">Result: <span id="mp3-output">---</span></div>
+            </div>
+
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-list-ol"></i></div>
+                <h3>MP4: Character Counter</h3>
+                <p>Counts characters (excluding outer spaces).</p>
+                <input type="text" id="mp4-input" placeholder="Type text here...">
+                <button onclick="countCharacters()" class="btn-run">Count Now</button>
+                <div class="result-box">Total Count: <span id="mp4-output">---</span></div>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-envelope-open-text"></i></div>
+                <h3>MP5: Email Checker</h3>
+                <p>Checks if the input is a valid email (must contain @).</p>
+                <input type="text" id="mp5-input" placeholder="e.g., student@email.com">
+                <button onclick="checkEmail()" class="btn-run">Validate Email</button>
+                <div class="result-box">
+                <strong>Status:</strong> <span id="mp5-output">---</span></div>
+            </div>
+        </div> 
+    </div>
+    </section>
+
+    <section id="certificates" class="certificates">
+    <div class="container">
+        <div class="cert-icon-top">
+            <i class="fas fa-medal"></i>
+        </div>
+        <h2>Certificates</h2>
+        <p class="section-subtitle"> Certifications and Courses I have completed</p>
+
+        <div class="cert-grid">
+            <div class="cert-card">
+                <div class="cert-img">
+                    <img src="cert1.jpg" alt="Agile Software Development">
+                </div>
+                <div class="cert-footer">
+                    <p>Agile Software Development</p>
+                    <span>Linked in</span>
+                </div>
+            </div>
+
+            <div class="cert-card">
+                <div class="cert-img">
+                    <img src="cert2.jpg" alt="Understading the impact of a Merger">
+                </div>
+                <div class="cert-footer">
+                    <p>Understading the impact of a Merger</p>
+                    <span>Linked in</span>
+                </div>
+            </div>
+
+            <div class="cert-card">
+                <div class="cert-img">
+                    <img src="cert4.jpg" alt="Cloud Foundations">
+                </div>
+                <div class="cert-footer">
+                    <p>Cloud Foundations</p>
+                    <span>AWS Academy</span>
+                </div>
+            </div>
+
+            <div class="cert-card">
+                <div class="cert-img">
+                    <img src="cert5.jpg" alt="Project Initiation">
+                </div>
+                <div class="cert-footer">
+                    <p>Project Initiation</p>
+                    <span>Coursera</span>
+                </div>
+            </div>
+
+            <div class="cert-card">
+                <div class="cert-img">
+                    <img src="cert6.jpg" alt="Foundations of Project Management">
+                </div>
+                <div class="cert-footer">
+                    <p>Foundations of Project Management</p>
+                    <span>Coursera</span>
+                </div>
+            </div>
+
+            <div class="cert-card">
+                <div class="cert-img">
+                    <img src="cert7.jpg" alt="Generative AI Foundations">
+                </div>
+                <div class="cert-footer">
+                    <p>Generative AI Foundations</p>
+                    <span>AWS Academy</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    </section>
+
+    <section id="badges" class="badges">
+    <div class="container">
+        <div class="badge-header-icon">
+            <i class="fas fa-ribbon"></i>
+        </div>
+        <h2>Badges</h2>
+        <p class="section-subtitle">Achievements badge along my journey</p>
+
+        <div class="badge-grid">
+            <div class="badge-card">
+                <div class="badge-img">
+                    <img src="badge1.jpg" alt="Cloud Foundations">
+                </div>
+                <div class="badge-footer">
+                    <p>Cloud Foundations</p>
+                </div>
+            </div>
+
+            <div class="badge-card">
+                <div class="badge-img">
+                    <img src="badge2.jpg" alt="Generative AI Foundations">
+                </div>
+                <div class="badge-footer">
+                    <p>Generative AI Foundations</p>
+                </div>
+            </div>  
+    </div>
+    </section>
+
+    <section id="contact" class="contact">
+    <div class="container">
+        <h2>Get In Touch</h2>
+        <p class="section-subtitle">Have a project in mind or just want to chat? Feel free to reach out!</p>
+
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                    <div>
+                        <p class="info-label">Email</p>
+                        <p class="info-text">hubertbantilan@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-phone"></i></div>
+                    <div>
+                        <p class="info-label">Phone</p>
+                        <p class="info-text">+63 977 284 3856 </p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div>
+                        <p class="info-label">Location</p>
+                        <p class="info-text">Sulop, Davao del Sur, Philippines</p>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form">
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" placeholder="Your name" required>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="your.email@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea rows="5" placeholder="Your message..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+            </form>
+        </div>
+    </div>
+    </section>
+
+    <footer class="footer">
+    <div class="container footer-content">
+        <div class="footer-col">
+            <h3 class="footer-logo">Hubert Kevin</h3>
+            <p class="footer-desc"p>
+                Front End Web Developer passionate about creating exceptional digital experiences.
+            </p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul class="footer-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#badges">Badges</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#js-logic">MPs</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Connect</h4>
+            <div class="footer-socials">
+                <a href="https://github.com/SkyFlakessagithub" target="_blank" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/hkjwbantilan@mcm.edu.ph" target="_blank" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="mailto:hubertbantilan@gmail.com" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Hubert Kevin.</p>
+    </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
